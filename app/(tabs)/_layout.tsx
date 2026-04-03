@@ -9,7 +9,7 @@ function TabIcon({ focused, icon, title }: any) {
         return (
             <ImageBackground
                 source={images.highlight}
-                className="flex flex-row w-full flex-1 min-w-[112px] min-h-16 mt-4 justify-center items-center rounded-full overflow-hidden"
+                className="flex flex-row w-full flex-1 min-w-[112px] min-h-16 mb-3 justify-center items-center rounded-full overflow-hidden"
             >
                 <Image source={icon} tintColor="#151312" className="size-5" />
                 <Text className="text-secondary text-base font-semibold ml-2">
@@ -20,7 +20,7 @@ function TabIcon({ focused, icon, title }: any) {
     }
 
     return (
-        <View className="size-full justify-center items-center mt-4 rounded-full">
+        <View className="size-full justify-center items-center mb-3 rounded-full bg-[#0F0D2301]">
             <Image source={icon} tintColor="#A8B5DB" className="size-5" />
         </View>
     );
@@ -55,6 +55,7 @@ export default function TabsLayout() {
                 options={{
                     title: "index",
                     headerShown: false,
+                    tabBarIconStyle: { width: "100%", height: 52 },
                     tabBarIcon: ({ focused }) => (
                         <TabIcon focused={focused} icon={icons.home} title="Home" />
                     ),
@@ -66,6 +67,7 @@ export default function TabsLayout() {
                 options={{
                     title: "Search",
                     headerShown: false,
+                    tabBarIconStyle: { width: "100%", height: 52 },
                     tabBarIcon: ({ focused }) => (
                         <TabIcon focused={focused} icon={icons.search} title="Search" />
                     ),
@@ -77,6 +79,7 @@ export default function TabsLayout() {
                 options={{
                     title: "Save",
                     headerShown: false,
+                    tabBarIconStyle: { width: "100%", height: 52 },
                     tabBarIcon: ({ focused }) => (
                         <TabIcon focused={focused} icon={icons.save} title="Save" />
                     ),
@@ -88,6 +91,7 @@ export default function TabsLayout() {
                 options={{
                     title: "Profile",
                     headerShown: false,
+                    tabBarIconStyle: { width: "100%", height: 52 },
                     tabBarIcon: ({ focused }) => (
                         <TabIcon focused={focused} icon={icons.person} title="Profile" />
                     ),
